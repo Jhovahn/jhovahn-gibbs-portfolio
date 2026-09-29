@@ -113,7 +113,7 @@
   .bar i { display: block; height: 100%; background: var(--ink); }
   .bar-row .v { font-family: var(--mono); font-size: 13px; text-align: right; font-variant-numeric: tabular-nums; }
 
-  .more { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 56px; margin-top: clamp(48px, 6vw, 72px); }
+  .more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 40px; margin-top: clamp(48px, 6vw, 72px); }
   .mini { border-top: 1px solid var(--ink); padding-top: 18px; }
   .mini-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 12px; }
   .mini h3 { margin: 0; font-weight: 900; font-variation-settings: "wdth" 64; font-size: clamp(34px, 3.8vw, 48px); line-height: .9; text-transform: uppercase; }
@@ -142,6 +142,7 @@
   .btn:hover { background: transparent; color: var(--ink); }
   footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 16px; padding-top: 10px; border-top: 1px solid var(--line); }
 
+  @media (max-width: 960px) { .more { grid-template-columns: 1fr; } }
   @media (max-width: 800px) {
     .hero-row, .role, .project, .more { grid-template-columns: 1fr; }
     .grid-4 { grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -282,6 +283,20 @@
         <div class="mini-links label">
           <a href="https://morgenwort.com" target="_blank" rel="noopener">Live ↗</a>
           <a href="https://github.com/Jhovahn/morgenwort" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </article>
+
+      <article class="mini">
+        <div class="mini-head">
+          <h3>Task Streak</h3>
+          <span class="label">Android · Google Play</span>
+        </div>
+        <p>An Android app for weekly goals like "play chess five times this week." Each task has a built-in Pomodoro-style timer, and every finished session counts toward that week's goal.</p>
+        <p>Counts reset every Monday at 4 AM on a scheduled alarm, and all data stays on the device.</p>
+        <div class="stack-line">Kotlin · Jetpack Compose · Room · DataStore · AlarmManager</div>
+        <div class="mini-links label">
+          <a href="https://play.google.com/store/apps/details?id=com.jhovahn.habittracker" target="_blank" rel="noopener">Google Play ↗</a>
+          <a href="https://github.com/Jhovahn/DailyHabitTracker" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
       </article>
     </div>

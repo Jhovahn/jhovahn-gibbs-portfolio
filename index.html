@@ -113,7 +113,7 @@
   .bar i { display: block; height: 100%; background: var(--ink); }
   .bar-row .v { font-family: var(--mono); font-size: 13px; text-align: right; font-variant-numeric: tabular-nums; }
 
-  .more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 40px; margin-top: clamp(48px, 6vw, 72px); }
+  .more { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 40px; margin-top: clamp(48px, 6vw, 72px); }
   .mini { border-top: 1px solid var(--ink); padding-top: 18px; }
   .mini-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 12px; }
   .mini h3 { margin: 0; font-weight: 900; font-variation-settings: "wdth" 64; font-size: clamp(34px, 3.8vw, 48px); line-height: .9; text-transform: uppercase; }
@@ -237,7 +237,7 @@
     <div class="sec-head"><h2>Projects</h2><span class="label">Applied AI</span></div>
     <div class="project">
       <div>
-        <h3>Job Pipeline RAG</h3>
+        <h3>RAG Pipeline</h3>
         <p>A Q&amp;A system over a personal document set, built on FastAPI with local sentence-transformer embeddings and a cosine-similarity index written from scratch. Exact and numeric questions go to a structured data parser instead of embeddings.</p>
         <p>A rerunnable eval harness took answer accuracy from 20% to 100% over two debugging passes. It has a 12-test pytest suite and runs in Docker.</p>
         <div class="stack-line">Python · FastAPI · sentence-transformers · NumPy · pytest · Docker</div>
@@ -257,6 +257,19 @@
     </div>
 
     <div class="more">
+      <article class="mini">
+        <div class="mini-head">
+          <h3>Tiles &amp; Targets</h3>
+          <span class="label">Word &amp; maths game · Live on web · iOS &amp; Android coming soon</span>
+        </div>
+        <p>A letters-and-numbers game built with Expo, live on the web now, with iOS and Android apps on the way from the same codebase. You build the longest word from nine tiles, hit a target number with six, and solve a nine-letter anagram, all against the clock. There's a daily puzzle that's the same for everyone, plus challenge links you can send to friends.</p>
+        <p>Live games run on a Cloudflare Worker with one Durable Object per game. The server and the app share the same rules module, so they can't disagree about the score. All the game logic is plain TypeScript tested with Jest, including a solver that checks every possible numbers answer.</p>
+        <div class="stack-line">React Native · Expo Router · TypeScript · Reanimated · Cloudflare Workers · Durable Objects · D1 · Jest</div>
+        <div class="mini-links label">
+          <a href="https://tilesandtargets.com" target="_blank" rel="noopener">Live ↗</a>
+        </div>
+      </article>
+
       <article class="mini">
         <div class="mini-head">
           <h3>Clarity</h3>
